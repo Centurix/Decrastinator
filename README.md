@@ -18,3 +18,5 @@ The second button moves the top "Doing" ticket to the "Done" list
 The third button resets the "Doing" ticket to the "Todo" list again
 
 This script is designed to run on a Raspberry Pi Zero 2 W which connects to the mini keyboard and the printer. Makes it a whole unit.
+
+[Video of it in action](https://youtu.be/Vpm1Y3gxo6Q?si=V4-WHp2PrWcyJMT-)
